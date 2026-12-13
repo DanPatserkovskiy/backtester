@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['trade_0',['Trade',['../structbacktest_1_1Trade.html',1,'backtest']]]
+  ['historicaldata_0',['HistoricalData',['../structbacktest_1_1HistoricalData.html',1,'backtest']]]
 ];

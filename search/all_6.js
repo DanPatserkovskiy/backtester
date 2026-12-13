@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['open_0',['open',['../structbacktest_1_1Bar.html#aebf29225885fb03d53395f5f0ac9663f',1,'backtest::Bar']]]
+  ['initial_5fcash_0',['initial_cash',['../structbacktest_1_1BacktestConfig.html#a767d6ad871c61ce3e292350a448f8bab',1,'backtest::BacktestConfig']]]
 ];

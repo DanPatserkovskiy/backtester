@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['high_0',['high',['../structbacktest_1_1Bar.html#a3a4c137a3655913459682c1ade3c1e98',1,'backtest::Bar']]]
+  ['dates_0',['dates',['../structbacktest_1_1HistoricalData.html#aac2884059b9d33035f861bd76aee37b0',1,'backtest::HistoricalData']]]
 ];

@@ -12,8 +12,23 @@ digraph "include/backtest/types.hpp"
   Node2 -> Node4 [id="edge3_Node000002_Node000004",dir="back",color="steelblue1",style="solid",tooltip=" "];
   Node4 [id="Node000004",label="src/main.cpp",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$main_8cpp.html",tooltip=" "];
   Node1 -> Node5 [id="edge4_Node000001_Node000005",dir="back",color="steelblue1",style="solid",tooltip=" "];
-  Node5 [id="Node000005",label="include/backtest/sma.hpp",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$sma_8hpp.html",tooltip=" "];
-  Node5 -> Node4 [id="edge5_Node000005_Node000004",dir="back",color="steelblue1",style="solid",tooltip=" "];
-  Node5 -> Node6 [id="edge6_Node000005_Node000006",dir="back",color="steelblue1",style="solid",tooltip=" "];
-  Node6 [id="Node000006",label="src/sma.cpp",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$sma_8cpp.html",tooltip=" "];
+  Node5 [id="Node000005",label="include/backtest/csv.hpp",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$csv_8hpp.html",tooltip=" "];
+  Node5 -> Node6 [id="edge5_Node000005_Node000006",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node6 [id="Node000006",label="src/csv.cpp",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$csv_8cpp.html",tooltip=" "];
+  Node5 -> Node4 [id="edge6_Node000005_Node000004",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node1 -> Node7 [id="edge7_Node000001_Node000007",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node7 [id="Node000007",label="include/backtest/report.hpp",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$report_8hpp.html",tooltip=" "];
+  Node7 -> Node4 [id="edge8_Node000007_Node000004",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node7 -> Node8 [id="edge9_Node000007_Node000008",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node8 [id="Node000008",label="src/report.cpp",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$report_8cpp.html",tooltip=" "];
+  Node1 -> Node9 [id="edge10_Node000001_Node000009",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node9 [id="Node000009",label="include/backtest/signals\l_csv.hpp",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$signals__csv_8hpp.html",tooltip=" "];
+  Node9 -> Node4 [id="edge11_Node000009_Node000004",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node9 -> Node10 [id="edge12_Node000009_Node000010",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node10 [id="Node000010",label="src/signals_csv.cpp",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$signals__csv_8cpp.html",tooltip=" "];
+  Node1 -> Node11 [id="edge13_Node000001_Node000011",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node11 [id="Node000011",label="include/backtest/sma.hpp",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$sma_8hpp.html",tooltip=" "];
+  Node11 -> Node4 [id="edge14_Node000011_Node000004",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node11 -> Node12 [id="edge15_Node000011_Node000012",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node12 [id="Node000012",label="src/sma.cpp",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$sma_8cpp.html",tooltip=" "];
 }

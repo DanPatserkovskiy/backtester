@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['max_5fdrawdown_0',['max_drawdown',['../structbacktest_1_1Result.html#ac1c31957fe1c0e2b38058ebcd62b11c6',1,'backtest::Result']]]
+  ['final_5fequity_0',['final_equity',['../structbacktest_1_1BuyHoldResult.html#a85c7d106a500d8e2c99c6db3c9ba0161',1,'backtest::BuyHoldResult']]]
 ];

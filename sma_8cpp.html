@@ -92,7 +92,9 @@ $(function(){initNavTree('sma_8cpp.html','',''); });
 </div><!--header-->
 <div class="contents">
 <div class="textblock"><code>#include &quot;<a class="el" href="sma_8hpp_source.html">backtest/sma.hpp</a>&quot;</code><br />
-<code>#include &lt;numeric&gt;</code><br />
+<code>#include &lt;cmath&gt;</code><br />
+<code>#include &lt;stdexcept&gt;</code><br />
+<code>#include &lt;string&gt;</code><br />
 </div><div class="textblock"><div class="dynheader">
 Include dependency graph for sma.cpp:</div>
 <div class="dyncontent">
@@ -105,10 +107,8 @@ Namespaces</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
-<tr class="memitem:a282ec38008601b58721ae19978c1ad4d" id="r_a282ec38008601b58721ae19978c1ad4d"><td class="memItemLeft" align="right" valign="top">std::vector&lt; double &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacebacktest.html#a282ec38008601b58721ae19978c1ad4d">backtest::sma</a> (const std::vector&lt; double &gt; &amp;prices, size_t window)</td></tr>
-<tr class="memdesc:a282ec38008601b58721ae19978c1ad4d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Вычисляет простую скользящую среднюю (SMA).  <br /></td></tr>
-<tr class="memitem:a5c601187f4a041e1b6be916626e88ead" id="r_a5c601187f4a041e1b6be916626e88ead"><td class="memItemLeft" align="right" valign="top">std::vector&lt; <a class="el" href="namespacebacktest.html#ac634b20e055597bf33c9e6057fb3522d">Signal</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacebacktest.html#a5c601187f4a041e1b6be916626e88ead">backtest::sma_crossover_signals</a> (const std::vector&lt; double &gt; &amp;prices, size_t short_w, size_t long_w)</td></tr>
-<tr class="memdesc:a5c601187f4a041e1b6be916626e88ead"><td class="mdescLeft">&#160;</td><td class="mdescRight">Генерирует сигналы Buy/Sell на основе пересечения двух SMA.  <br /></td></tr>
+<tr class="memitem:a40502a44edbed3372c09ab400c2d462d" id="r_a40502a44edbed3372c09ab400c2d462d"><td class="memItemLeft" align="right" valign="top">std::vector&lt; double &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacebacktest.html#a40502a44edbed3372c09ab400c2d462d">backtest::sma</a> (const std::vector&lt; double &gt; &amp;prices, std::size_t window)</td></tr>
+<tr class="memitem:af731a7bb9c0898d74789ea5921c181bf" id="r_af731a7bb9c0898d74789ea5921c181bf"><td class="memItemLeft" align="right" valign="top">std::vector&lt; <a class="el" href="namespacebacktest.html#ac634b20e055597bf33c9e6057fb3522d">Signal</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacebacktest.html#af731a7bb9c0898d74789ea5921c181bf">backtest::sma_crossover_signals</a> (const std::vector&lt; double &gt; &amp;prices, std::size_t short_w, std::size_t long_w)</td></tr>
 </table>
 </div><!-- contents -->
 </div><!-- doc-content -->

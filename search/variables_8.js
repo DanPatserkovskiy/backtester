@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['realized_5fpnl_0',['realized_pnl',['../structbacktest_1_1Result.html#a1a828c4161f8473294c0b6fe7ad3f038',1,'backtest::Result']]]
+  ['max_5fdrawdown_0',['max_drawdown',['../structbacktest_1_1Result.html#ac1c31957fe1c0e2b38058ebcd62b11c6',1,'backtest::Result::max_drawdown'],['../structbacktest_1_1BuyHoldResult.html#af1bbdcead6a055a30e0a06cf0311929d',1,'backtest::BuyHoldResult::max_drawdown']]]
 ];

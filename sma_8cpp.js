@@ -1,5 +1,5 @@
 var sma_8cpp =
 [
-    [ "backtest::sma", "namespacebacktest.html#a282ec38008601b58721ae19978c1ad4d", null ],
-    [ "backtest::sma_crossover_signals", "namespacebacktest.html#a5c601187f4a041e1b6be916626e88ead", null ]
+    [ "backtest::sma", "namespacebacktest.html#a40502a44edbed3372c09ab400c2d462d", null ],
+    [ "backtest::sma_crossover_signals", "namespacebacktest.html#af731a7bb9c0898d74789ea5921c181bf", null ]
 ];

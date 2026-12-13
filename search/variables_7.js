@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['qty_0',['qty',['../structbacktest_1_1Trade.html#a5a110e3381f46e17d0b892be127ebb34',1,'backtest::Trade']]]
+  ['low_0',['low',['../structbacktest_1_1Bar.html#a6f8db7b6615af58ae5605a786a009a1d',1,'backtest::Bar']]]
 ];

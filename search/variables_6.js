@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['pnl_0',['pnl',['../structbacktest_1_1Trade.html#a1d60e1cb3ed8f108fe41e4c45794d9f8',1,'backtest::Trade']]]
+  ['initial_5fcash_0',['initial_cash',['../structbacktest_1_1BacktestConfig.html#a767d6ad871c61ce3e292350a448f8bab',1,'backtest::BacktestConfig']]]
 ];

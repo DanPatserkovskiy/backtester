@@ -1,8 +1,6 @@
 var searchData=
 [
-  ['entry_5fbar_0',['entry_bar',['../structbacktest_1_1Trade.html#abe8222dc5aadd3d5887b5e460a54bc37',1,'backtest::Trade']]],
-  ['entry_5fprice_1',['entry_price',['../structbacktest_1_1Trade.html#a7cbc10d35346a94fdd93f2cb0aaca73a',1,'backtest::Trade']]],
-  ['equity_5fcurve_2',['equity_curve',['../structbacktest_1_1Result.html#a16a59d8b50b61cfb90def748c985a766',1,'backtest::Result']]],
-  ['exit_5fbar_3',['exit_bar',['../structbacktest_1_1Trade.html#ae7704d354075c2e144fd01a87d6c9742',1,'backtest::Trade']]],
-  ['exit_5fprice_4',['exit_price',['../structbacktest_1_1Trade.html#a72ef4863b8c247a6fd455b2df97a40ba',1,'backtest::Trade']]]
+  ['close_0',['close',['../structbacktest_1_1Bar.html#a64b57e788b2ae56f93d2cac74c3732e1',1,'backtest::Bar']]],
+  ['commission_5fbps_1',['commission_bps',['../structbacktest_1_1ExecutionCosts.html#a17d07450b08340be6cffe3eb877c6c5f',1,'backtest::ExecutionCosts']]],
+  ['costs_2',['costs',['../structbacktest_1_1BacktestConfig.html#a1620569d7837d40bc2b09a79b01921cf',1,'backtest::BacktestConfig']]]
 ];

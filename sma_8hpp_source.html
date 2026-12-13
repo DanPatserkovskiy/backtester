@@ -92,17 +92,27 @@ $(function(){initNavTree('sma_8hpp_source.html','',''); });
 </div><!--header-->
 <div class="contents">
 <a href="sma_8hpp.html">Go to the documentation of this file.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="preprocessor">#pragma once</span></div>
-<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span><span class="preprocessor">#include &lt;vector&gt;</span></div>
-<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="preprocessor">#include &quot;<a class="code" href="types_8hpp.html">backtest/types.hpp</a>&quot;</span></div>
-<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span> </div>
-<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespacebacktest.html">backtest</a> {</div>
-<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span>    std::vector&lt;double&gt; <a class="code hl_function" href="namespacebacktest.html#a282ec38008601b58721ae19978c1ad4d">sma</a>(<span class="keyword">const</span> std::vector&lt;double&gt;&amp; prices, <span class="keywordtype">size_t</span> window);</div>
-<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span></div>
-<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span>    std::vector&lt;Signal&gt; <a class="code hl_function" href="namespacebacktest.html#a5c601187f4a041e1b6be916626e88ead">sma_crossover_signals</a>(<span class="keyword">const</span> std::vector&lt;double&gt;&amp; prices, <span class="keywordtype">size_t</span> short_w, <span class="keywordtype">size_t</span> long_w);</div>
-<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span>}</div>
-<div class="ttc" id="anamespacebacktest_html"><div class="ttname"><a href="namespacebacktest.html">backtest</a></div><div class="ttdef"><b>Definition</b> backtester.hpp:5</div></div>
-<div class="ttc" id="anamespacebacktest_html_a282ec38008601b58721ae19978c1ad4d"><div class="ttname"><a href="namespacebacktest.html#a282ec38008601b58721ae19978c1ad4d">backtest::sma</a></div><div class="ttdeci">std::vector&lt; double &gt; sma(const std::vector&lt; double &gt; &amp;prices, size_t window)</div><div class="ttdoc">Вычисляет простую скользящую среднюю (SMA).</div><div class="ttdef"><b>Definition</b> sma.cpp:5</div></div>
-<div class="ttc" id="anamespacebacktest_html_a5c601187f4a041e1b6be916626e88ead"><div class="ttname"><a href="namespacebacktest.html#a5c601187f4a041e1b6be916626e88ead">backtest::sma_crossover_signals</a></div><div class="ttdeci">std::vector&lt; Signal &gt; sma_crossover_signals(const std::vector&lt; double &gt; &amp;prices, size_t short_w, size_t long_w)</div><div class="ttdoc">Генерирует сигналы Buy/Sell на основе пересечения двух SMA.</div><div class="ttdef"><b>Definition</b> sma.cpp:22</div></div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span> </div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="preprocessor">#include &lt;cstddef&gt;</span></div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="preprocessor">#include &lt;vector&gt;</span></div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span> </div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="preprocessor">#include &quot;<a class="code" href="types_8hpp.html">backtest/types.hpp</a>&quot;</span></div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span> </div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespacebacktest.html">backtest</a> {</div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span> </div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span>std::vector&lt;double&gt; <a class="code hl_function" href="namespacebacktest.html#a40502a44edbed3372c09ab400c2d462d">sma</a>(</div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span>    <span class="keyword">const</span> std::vector&lt;double&gt;&amp; prices,</div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span>    std::size_t window);</div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span> </div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span>std::vector&lt;Signal&gt; <a class="code hl_function" href="namespacebacktest.html#af731a7bb9c0898d74789ea5921c181bf">sma_crossover_signals</a>(</div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span>    <span class="keyword">const</span> std::vector&lt;double&gt;&amp; prices,</div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span>    std::size_t short_w,</div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span>    std::size_t long_w);</div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span> </div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span>}</div>
+<div class="ttc" id="anamespacebacktest_html"><div class="ttname"><a href="namespacebacktest.html">backtest</a></div><div class="ttdef"><b>Definition</b> backtester.hpp:7</div></div>
+<div class="ttc" id="anamespacebacktest_html_a40502a44edbed3372c09ab400c2d462d"><div class="ttname"><a href="namespacebacktest.html#a40502a44edbed3372c09ab400c2d462d">backtest::sma</a></div><div class="ttdeci">std::vector&lt; double &gt; sma(const std::vector&lt; double &gt; &amp;prices, std::size_t window)</div><div class="ttdef"><b>Definition</b> sma.cpp:26</div></div>
+<div class="ttc" id="anamespacebacktest_html_af731a7bb9c0898d74789ea5921c181bf"><div class="ttname"><a href="namespacebacktest.html#af731a7bb9c0898d74789ea5921c181bf">backtest::sma_crossover_signals</a></div><div class="ttdeci">std::vector&lt; Signal &gt; sma_crossover_signals(const std::vector&lt; double &gt; &amp;prices, std::size_t short_w, std::size_t long_w)</div><div class="ttdef"><b>Definition</b> sma.cpp:59</div></div>
 <div class="ttc" id="atypes_8hpp_html"><div class="ttname"><a href="types_8hpp.html">types.hpp</a></div></div>
 </div><!-- fragment --></div><!-- contents -->
 </div><!-- doc-content -->

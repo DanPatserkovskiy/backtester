@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['unrealized_5fpnl_0',['unrealized_pnl',['../structbacktest_1_1Result.html#a3e97ecca3027c9b8d05612707647c0fe',1,'backtest::Result']]]
+  ['qty_0',['qty',['../structbacktest_1_1Trade.html#a5a110e3381f46e17d0b892be127ebb34',1,'backtest::Trade']]]
 ];

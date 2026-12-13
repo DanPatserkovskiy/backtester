@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['low_0',['low',['../structbacktest_1_1Bar.html#a6f8db7b6615af58ae5605a786a009a1d',1,'backtest::Bar']]]
+  ['final_5fequity_0',['final_equity',['../structbacktest_1_1BuyHoldResult.html#a85c7d106a500d8e2c99c6db3c9ba0161',1,'backtest::BuyHoldResult']]]
 ];

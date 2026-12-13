@@ -1,5 +1,5 @@
 var searchData=
 [
-  ['total_5freturn_0',['total_return',['../structbacktest_1_1Result.html#a70bf39c18ac8f4461cb455eb71c36898',1,'backtest::Result']]],
-  ['trades_1',['trades',['../structbacktest_1_1Result.html#af559808b40e88f941a0b8d2caca72cdf',1,'backtest::Result']]]
+  ['percent_0',['percent',['../structbacktest_1_1SignalInstruction.html#ab6963b5a5c1446a31827db4028dff017',1,'backtest::SignalInstruction']]],
+  ['pnl_1',['pnl',['../structbacktest_1_1Trade.html#a1d60e1cb3ed8f108fe41e4c45794d9f8',1,'backtest::Trade']]]
 ];

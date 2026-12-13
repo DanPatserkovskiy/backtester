@@ -92,17 +92,41 @@ $(function(){initNavTree('backtester_8hpp_source.html','',''); });
 </div><!--header-->
 <div class="contents">
 <a href="backtester_8hpp.html">Go to the documentation of this file.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="preprocessor">#pragma once</span></div>
-<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span><span class="preprocessor">#include &lt;vector&gt;</span></div>
-<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="preprocessor">#include &quot;<a class="code" href="types_8hpp.html">backtest/types.hpp</a>&quot;</span></div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span> </div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="preprocessor">#include &lt;vector&gt;</span></div>
 <div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span> </div>
-<div class="foldopen" id="foldopen00005" data-start="{" data-end="}">
-<div class="line"><a id="l00005" name="l00005"></a><span class="lineno"><a class="line" href="namespacebacktest.html">    5</a></span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespacebacktest.html">backtest</a> {</div>
-<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span>    <a class="code hl_struct" href="structbacktest_1_1Result.html">Result</a> <a class="code hl_function" href="namespacebacktest.html#a2dd64d0ad0e5b6a5ec276207147b485b">run_backtest</a>(<span class="keyword">const</span> std::vector&lt;Bar&gt;&amp; bars, <span class="keyword">const</span> std::vector&lt;Signal&gt;&amp; signals, <span class="keywordtype">double</span> initial_cash = 10000.0);</div>
-<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span>}</div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="preprocessor">#include &quot;<a class="code" href="types_8hpp.html">backtest/types.hpp</a>&quot;</span></div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span> </div>
+<div class="foldopen" id="foldopen00007" data-start="{" data-end="}">
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno"><a class="line" href="namespacebacktest.html">    7</a></span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespacebacktest.html">backtest</a> {</div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span> </div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><a class="code hl_struct" href="structbacktest_1_1Result.html">Result</a> <a class="code hl_function" href="namespacebacktest.html#a4ceae3264f92e024390c48705a2e84ef">run_backtest</a>(</div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span>    <span class="keyword">const</span> std::vector&lt;Bar&gt;&amp; bars,</div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span>    <span class="keyword">const</span> std::vector&lt;Signal&gt;&amp; signals,</div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span>    <span class="keyword">const</span> <a class="code hl_struct" href="structbacktest_1_1BacktestConfig.html">BacktestConfig</a>&amp; config);</div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span> </div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span><a class="code hl_struct" href="structbacktest_1_1Result.html">Result</a> <a class="code hl_function" href="namespacebacktest.html#a4ceae3264f92e024390c48705a2e84ef">run_backtest</a>(</div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span>    <span class="keyword">const</span> std::vector&lt;Bar&gt;&amp; bars,</div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span>    <span class="keyword">const</span> std::vector&lt;SignalInstruction&gt;&amp; instructions,</div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span>    <span class="keyword">const</span> <a class="code hl_struct" href="structbacktest_1_1BacktestConfig.html">BacktestConfig</a>&amp; config);</div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span> </div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span><a class="code hl_struct" href="structbacktest_1_1Result.html">Result</a> <a class="code hl_function" href="namespacebacktest.html#a4ceae3264f92e024390c48705a2e84ef">run_backtest</a>(</div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span>    <span class="keyword">const</span> std::vector&lt;Bar&gt;&amp; bars,</div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span>    <span class="keyword">const</span> std::vector&lt;Signal&gt;&amp; signals,</div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span>    <span class="keywordtype">double</span> initial_cash = 10000.0);</div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span> </div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span><a class="code hl_struct" href="structbacktest_1_1BuyHoldResult.html">BuyHoldResult</a> <a class="code hl_function" href="namespacebacktest.html#aa6ee8e3685966b54c4aeb3e4a38b62c4">run_buy_and_hold</a>(</div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span>    <span class="keyword">const</span> std::vector&lt;Bar&gt;&amp; bars,</div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span>    <span class="keyword">const</span> <a class="code hl_struct" href="structbacktest_1_1BacktestConfig.html">BacktestConfig</a>&amp; config);</div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span> </div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span>}</div>
 </div>
-<div class="ttc" id="anamespacebacktest_html"><div class="ttname"><a href="namespacebacktest.html">backtest</a></div><div class="ttdef"><b>Definition</b> backtester.hpp:5</div></div>
-<div class="ttc" id="anamespacebacktest_html_a2dd64d0ad0e5b6a5ec276207147b485b"><div class="ttname"><a href="namespacebacktest.html#a2dd64d0ad0e5b6a5ec276207147b485b">backtest::run_backtest</a></div><div class="ttdeci">Result run_backtest(const std::vector&lt; Bar &gt; &amp;bars, const std::vector&lt; Signal &gt; &amp;signals, double initial_cash=10000.0)</div><div class="ttdoc">Запускает симуляцию бэктеста.</div><div class="ttdef"><b>Definition</b> backtester.cpp:5</div></div>
-<div class="ttc" id="astructbacktest_1_1Result_html"><div class="ttname"><a href="structbacktest_1_1Result.html">backtest::Result</a></div><div class="ttdef"><b>Definition</b> types.hpp:23</div></div>
+<div class="ttc" id="anamespacebacktest_html"><div class="ttname"><a href="namespacebacktest.html">backtest</a></div><div class="ttdef"><b>Definition</b> backtester.hpp:7</div></div>
+<div class="ttc" id="anamespacebacktest_html_a4ceae3264f92e024390c48705a2e84ef"><div class="ttname"><a href="namespacebacktest.html#a4ceae3264f92e024390c48705a2e84ef">backtest::run_backtest</a></div><div class="ttdeci">Result run_backtest(const std::vector&lt; Bar &gt; &amp;bars, const std::vector&lt; Signal &gt; &amp;signals, const BacktestConfig &amp;config)</div><div class="ttdef"><b>Definition</b> backtester.cpp:129</div></div>
+<div class="ttc" id="anamespacebacktest_html_aa6ee8e3685966b54c4aeb3e4a38b62c4"><div class="ttname"><a href="namespacebacktest.html#aa6ee8e3685966b54c4aeb3e4a38b62c4">backtest::run_buy_and_hold</a></div><div class="ttdeci">BuyHoldResult run_buy_and_hold(const std::vector&lt; Bar &gt; &amp;bars, const BacktestConfig &amp;config)</div><div class="ttdef"><b>Definition</b> backtester.cpp:409</div></div>
+<div class="ttc" id="astructbacktest_1_1BacktestConfig_html"><div class="ttname"><a href="structbacktest_1_1BacktestConfig.html">backtest::BacktestConfig</a></div><div class="ttdef"><b>Definition</b> types.hpp:31</div></div>
+<div class="ttc" id="astructbacktest_1_1BuyHoldResult_html"><div class="ttname"><a href="structbacktest_1_1BuyHoldResult.html">backtest::BuyHoldResult</a></div><div class="ttdef"><b>Definition</b> types.hpp:64</div></div>
+<div class="ttc" id="astructbacktest_1_1Result_html"><div class="ttname"><a href="structbacktest_1_1Result.html">backtest::Result</a></div><div class="ttdef"><b>Definition</b> types.hpp:47</div></div>
 <div class="ttc" id="atypes_8hpp_html"><div class="ttname"><a href="types_8hpp.html">types.hpp</a></div></div>
 </div><!-- fragment --></div><!-- contents -->
 </div><!-- doc-content -->

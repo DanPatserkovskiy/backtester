@@ -94,9 +94,14 @@ $(function(){initNavTree('namespacebacktest.html','',''); });
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
+<tr class="memitem:HistoricalData" id="r_HistoricalData"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structbacktest_1_1HistoricalData.html">HistoricalData</a></td></tr>
 <tr class="memitem:Bar" id="r_Bar"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structbacktest_1_1Bar.html">Bar</a></td></tr>
+<tr class="memitem:SignalInstruction" id="r_SignalInstruction"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structbacktest_1_1SignalInstruction.html">SignalInstruction</a></td></tr>
+<tr class="memitem:ExecutionCosts" id="r_ExecutionCosts"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structbacktest_1_1ExecutionCosts.html">ExecutionCosts</a></td></tr>
+<tr class="memitem:BacktestConfig" id="r_BacktestConfig"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structbacktest_1_1BacktestConfig.html">BacktestConfig</a></td></tr>
 <tr class="memitem:Trade" id="r_Trade"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structbacktest_1_1Trade.html">Trade</a></td></tr>
 <tr class="memitem:Result" id="r_Result"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structbacktest_1_1Result.html">Result</a></td></tr>
+<tr class="memitem:BuyHoldResult" id="r_BuyHoldResult"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structbacktest_1_1BuyHoldResult.html">BuyHoldResult</a></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-enum-members" class="groupheader"><a id="enum-members" name="enum-members"></a>
 Enumerations</h2></td></tr>
@@ -107,18 +112,19 @@ Enumerations</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
+<tr class="memitem:a4ceae3264f92e024390c48705a2e84ef" id="r_a4ceae3264f92e024390c48705a2e84ef"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structbacktest_1_1Result.html">Result</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4ceae3264f92e024390c48705a2e84ef">run_backtest</a> (const std::vector&lt; <a class="el" href="structbacktest_1_1Bar.html">Bar</a> &gt; &amp;bars, const std::vector&lt; <a class="el" href="#ac634b20e055597bf33c9e6057fb3522d">Signal</a> &gt; &amp;signals, const <a class="el" href="structbacktest_1_1BacktestConfig.html">BacktestConfig</a> &amp;config)</td></tr>
+<tr class="memitem:af8deea1933d2cdada94f110a044d70f7" id="r_af8deea1933d2cdada94f110a044d70f7"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structbacktest_1_1Result.html">Result</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af8deea1933d2cdada94f110a044d70f7">run_backtest</a> (const std::vector&lt; <a class="el" href="structbacktest_1_1Bar.html">Bar</a> &gt; &amp;bars, const std::vector&lt; <a class="el" href="structbacktest_1_1SignalInstruction.html">SignalInstruction</a> &gt; &amp;instructions, const <a class="el" href="structbacktest_1_1BacktestConfig.html">BacktestConfig</a> &amp;config)</td></tr>
 <tr class="memitem:a2dd64d0ad0e5b6a5ec276207147b485b" id="r_a2dd64d0ad0e5b6a5ec276207147b485b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structbacktest_1_1Result.html">Result</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2dd64d0ad0e5b6a5ec276207147b485b">run_backtest</a> (const std::vector&lt; <a class="el" href="structbacktest_1_1Bar.html">Bar</a> &gt; &amp;bars, const std::vector&lt; <a class="el" href="#ac634b20e055597bf33c9e6057fb3522d">Signal</a> &gt; &amp;signals, double initial_cash=10000.0)</td></tr>
-<tr class="memdesc:a2dd64d0ad0e5b6a5ec276207147b485b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Запускает симуляцию бэктеста.  <br /></td></tr>
+<tr class="memitem:aa6ee8e3685966b54c4aeb3e4a38b62c4" id="r_aa6ee8e3685966b54c4aeb3e4a38b62c4"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structbacktest_1_1BuyHoldResult.html">BuyHoldResult</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa6ee8e3685966b54c4aeb3e4a38b62c4">run_buy_and_hold</a> (const std::vector&lt; <a class="el" href="structbacktest_1_1Bar.html">Bar</a> &gt; &amp;bars, const <a class="el" href="structbacktest_1_1BacktestConfig.html">BacktestConfig</a> &amp;config)</td></tr>
+<tr class="memitem:a453482cb20b624aaf3e0e40a43c6bad6" id="r_a453482cb20b624aaf3e0e40a43c6bad6"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structbacktest_1_1HistoricalData.html">HistoricalData</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a453482cb20b624aaf3e0e40a43c6bad6">load_ohlc_csv</a> (const std::string &amp;path)</td></tr>
 <tr class="memitem:ab9212e6a2d4927cb2b01b5ff885c93d1" id="r_ab9212e6a2d4927cb2b01b5ff885c93d1"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab9212e6a2d4927cb2b01b5ff885c93d1">total_return</a> (const std::vector&lt; double &gt; &amp;equity, double initial_cash)</td></tr>
-<tr class="memdesc:ab9212e6a2d4927cb2b01b5ff885c93d1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Вычисляет общую доходность (Total Return).  <br /></td></tr>
 <tr class="memitem:a6d9d9bc0e7e240e634edbc9a6894f4a6" id="r_a6d9d9bc0e7e240e634edbc9a6894f4a6"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6d9d9bc0e7e240e634edbc9a6894f4a6">max_drawdown</a> (const std::vector&lt; double &gt; &amp;equity)</td></tr>
-<tr class="memdesc:a6d9d9bc0e7e240e634edbc9a6894f4a6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Вычисляет максимальную просадку (Max Drawdown).  <br /></td></tr>
 <tr class="memitem:a94fee9e5e355e56f06b58fc5462bdf67" id="r_a94fee9e5e355e56f06b58fc5462bdf67"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a94fee9e5e355e56f06b58fc5462bdf67">sharpe</a> (const std::vector&lt; double &gt; &amp;equity)</td></tr>
-<tr class="memdesc:a94fee9e5e355e56f06b58fc5462bdf67"><td class="mdescLeft">&#160;</td><td class="mdescRight">Вычисляет коэффициент Шарпа (Sharpe Ratio).  <br /></td></tr>
-<tr class="memitem:a282ec38008601b58721ae19978c1ad4d" id="r_a282ec38008601b58721ae19978c1ad4d"><td class="memItemLeft" align="right" valign="top">std::vector&lt; double &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a282ec38008601b58721ae19978c1ad4d">sma</a> (const std::vector&lt; double &gt; &amp;prices, size_t window)</td></tr>
-<tr class="memdesc:a282ec38008601b58721ae19978c1ad4d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Вычисляет простую скользящую среднюю (SMA).  <br /></td></tr>
-<tr class="memitem:a5c601187f4a041e1b6be916626e88ead" id="r_a5c601187f4a041e1b6be916626e88ead"><td class="memItemLeft" align="right" valign="top">std::vector&lt; <a class="el" href="#ac634b20e055597bf33c9e6057fb3522d">Signal</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5c601187f4a041e1b6be916626e88ead">sma_crossover_signals</a> (const std::vector&lt; double &gt; &amp;prices, size_t short_w, size_t long_w)</td></tr>
-<tr class="memdesc:a5c601187f4a041e1b6be916626e88ead"><td class="mdescLeft">&#160;</td><td class="mdescRight">Генерирует сигналы Buy/Sell на основе пересечения двух SMA.  <br /></td></tr>
+<tr class="memitem:abafcf1ead0a7664e8ca90182798228f3" id="r_abafcf1ead0a7664e8ca90182798228f3"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abafcf1ead0a7664e8ca90182798228f3">write_csv_report</a> (const std::string &amp;path, const std::vector&lt; std::string &gt; &amp;dates, const std::vector&lt; <a class="el" href="structbacktest_1_1Bar.html">Bar</a> &gt; &amp;bars, const std::vector&lt; double &gt; &amp;short_sma, const std::vector&lt; double &gt; &amp;long_sma, const std::vector&lt; <a class="el" href="#ac634b20e055597bf33c9e6057fb3522d">Signal</a> &gt; &amp;signals, const <a class="el" href="structbacktest_1_1Result.html">Result</a> &amp;strategy, const <a class="el" href="structbacktest_1_1BuyHoldResult.html">BuyHoldResult</a> &amp;buy_hold)</td></tr>
+<tr class="memitem:a3cc17a1ad1bc2d1ec7d2143631007767" id="r_a3cc17a1ad1bc2d1ec7d2143631007767"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3cc17a1ad1bc2d1ec7d2143631007767">write_html_report</a> (const std::string &amp;path, const std::vector&lt; std::string &gt; &amp;dates, const std::vector&lt; <a class="el" href="structbacktest_1_1Bar.html">Bar</a> &gt; &amp;bars, const std::vector&lt; double &gt; &amp;short_sma, const std::vector&lt; double &gt; &amp;long_sma, const std::vector&lt; <a class="el" href="#ac634b20e055597bf33c9e6057fb3522d">Signal</a> &gt; &amp;signals, const <a class="el" href="structbacktest_1_1Result.html">Result</a> &amp;strategy, const <a class="el" href="structbacktest_1_1BuyHoldResult.html">BuyHoldResult</a> &amp;buy_hold)</td></tr>
+<tr class="memitem:a0056c923a37aea9b23d595345e212ffb" id="r_a0056c923a37aea9b23d595345e212ffb"><td class="memItemLeft" align="right" valign="top">std::vector&lt; <a class="el" href="structbacktest_1_1SignalInstruction.html">SignalInstruction</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0056c923a37aea9b23d595345e212ffb">load_signals_csv</a> (const std::string &amp;path, const std::vector&lt; std::string &gt; &amp;market_dates)</td></tr>
+<tr class="memitem:a40502a44edbed3372c09ab400c2d462d" id="r_a40502a44edbed3372c09ab400c2d462d"><td class="memItemLeft" align="right" valign="top">std::vector&lt; double &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a40502a44edbed3372c09ab400c2d462d">sma</a> (const std::vector&lt; double &gt; &amp;prices, std::size_t window)</td></tr>
+<tr class="memitem:af731a7bb9c0898d74789ea5921c181bf" id="r_af731a7bb9c0898d74789ea5921c181bf"><td class="memItemLeft" align="right" valign="top">std::vector&lt; <a class="el" href="#ac634b20e055597bf33c9e6057fb3522d">Signal</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af731a7bb9c0898d74789ea5921c181bf">sma_crossover_signals</a> (const std::vector&lt; double &gt; &amp;prices, std::size_t short_w, std::size_t long_w)</td></tr>
 </table>
 <a name="doc-enum-members" id="doc-enum-members"></a><h2 id="header-doc-enum-members" class="groupheader">Enumeration Type Documentation</h2>
 <a id="ac634b20e055597bf33c9e6057fb3522d" name="ac634b20e055597bf33c9e6057fb3522d"></a>
@@ -149,6 +155,44 @@ Functions</h2></td></tr>
 </div>
 </div>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Function Documentation</h2>
+<a id="a453482cb20b624aaf3e0e40a43c6bad6" name="a453482cb20b624aaf3e0e40a43c6bad6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a453482cb20b624aaf3e0e40a43c6bad6">&#9670;&#160;</a></span>load_ohlc_csv()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structbacktest_1_1HistoricalData.html">HistoricalData</a> backtest::load_ohlc_csv </td>
+          <td>(</td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>path</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a0056c923a37aea9b23d595345e212ffb" name="a0056c923a37aea9b23d595345e212ffb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0056c923a37aea9b23d595345e212ffb">&#9670;&#160;</a></span>load_signals_csv()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::vector&lt; <a class="el" href="structbacktest_1_1SignalInstruction.html">SignalInstruction</a> &gt; backtest::load_signals_csv </td>
+          <td>(</td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>path</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::vector&lt; std::string &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>market_dates</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a id="a6d9d9bc0e7e240e634edbc9a6894f4a6" name="a6d9d9bc0e7e240e634edbc9a6894f4a6"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a6d9d9bc0e7e240e634edbc9a6894f4a6">&#9670;&#160;</a></span>max_drawdown()</h2>
 
@@ -164,12 +208,36 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>Вычисляет максимальную просадку (Max Drawdown). </p>
+</div>
+</div>
+<a id="a4ceae3264f92e024390c48705a2e84ef" name="a4ceae3264f92e024390c48705a2e84ef"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4ceae3264f92e024390c48705a2e84ef">&#9670;&#160;</a></span>run_backtest() <span class="overload">[1/3]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structbacktest_1_1Result.html">Result</a> backtest::run_backtest </td>
+          <td>(</td>
+          <td class="paramtype">const std::vector&lt; <a class="el" href="structbacktest_1_1Bar.html">Bar</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>bars</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::vector&lt; <a class="el" href="#ac634b20e055597bf33c9e6057fb3522d">Signal</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>signals</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structbacktest_1_1BacktestConfig.html">BacktestConfig</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>config</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
 
 </div>
 </div>
 <a id="a2dd64d0ad0e5b6a5ec276207147b485b" name="a2dd64d0ad0e5b6a5ec276207147b485b"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a2dd64d0ad0e5b6a5ec276207147b485b">&#9670;&#160;</a></span>run_backtest()</h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a2dd64d0ad0e5b6a5ec276207147b485b">&#9670;&#160;</a></span>run_backtest() <span class="overload">[2/3]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -192,16 +260,52 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>Запускает симуляцию бэктеста. </p>
-<dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramname">bars</td><td>Вектор баров (OHLC). </td></tr>
-    <tr><td class="paramname">signals</td><td>Вектор сигналов. </td></tr>
-    <tr><td class="paramname">initial_cash</td><td>Начальный капитал. </td></tr>
-  </table>
-  </dd>
-</dl>
-<dl class="section return"><dt>Returns</dt><dd>Результат бэктеста (сделки, PnL, метрики). </dd></dl>
+</div>
+</div>
+<a id="af8deea1933d2cdada94f110a044d70f7" name="af8deea1933d2cdada94f110a044d70f7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af8deea1933d2cdada94f110a044d70f7">&#9670;&#160;</a></span>run_backtest() <span class="overload">[3/3]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structbacktest_1_1Result.html">Result</a> backtest::run_backtest </td>
+          <td>(</td>
+          <td class="paramtype">const std::vector&lt; <a class="el" href="structbacktest_1_1Bar.html">Bar</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>bars</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::vector&lt; <a class="el" href="structbacktest_1_1SignalInstruction.html">SignalInstruction</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>instructions</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structbacktest_1_1BacktestConfig.html">BacktestConfig</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>config</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="aa6ee8e3685966b54c4aeb3e4a38b62c4" name="aa6ee8e3685966b54c4aeb3e4a38b62c4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa6ee8e3685966b54c4aeb3e4a38b62c4">&#9670;&#160;</a></span>run_buy_and_hold()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structbacktest_1_1BuyHoldResult.html">BuyHoldResult</a> backtest::run_buy_and_hold </td>
+          <td>(</td>
+          <td class="paramtype">const std::vector&lt; <a class="el" href="structbacktest_1_1Bar.html">Bar</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>bars</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structbacktest_1_1BacktestConfig.html">BacktestConfig</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>config</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
 
 </div>
 </div>
@@ -220,12 +324,10 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>Вычисляет коэффициент Шарпа (Sharpe Ratio). </p>
-
 </div>
 </div>
-<a id="a282ec38008601b58721ae19978c1ad4d" name="a282ec38008601b58721ae19978c1ad4d"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a282ec38008601b58721ae19978c1ad4d">&#9670;&#160;</a></span>sma()</h2>
+<a id="a40502a44edbed3372c09ab400c2d462d" name="a40502a44edbed3372c09ab400c2d462d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a40502a44edbed3372c09ab400c2d462d">&#9670;&#160;</a></span>sma()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -238,25 +340,15 @@ Functions</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">size_t</td>          <td class="paramname"><span class="paramname"><em>window</em></span>&#160;)</td>
+          <td class="paramtype">std::size_t</td>          <td class="paramname"><span class="paramname"><em>window</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p>Вычисляет простую скользящую среднюю (SMA). </p>
-<dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramname">prices</td><td>Вектор цен. </td></tr>
-    <tr><td class="paramname">window</td><td>Размер окна (период). </td></tr>
-  </table>
-  </dd>
-</dl>
-<dl class="section return"><dt>Returns</dt><dd>Вектор значений SMA. Первые window-1 элементов равны 0. </dd></dl>
-
 </div>
 </div>
-<a id="a5c601187f4a041e1b6be916626e88ead" name="a5c601187f4a041e1b6be916626e88ead"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a5c601187f4a041e1b6be916626e88ead">&#9670;&#160;</a></span>sma_crossover_signals()</h2>
+<a id="af731a7bb9c0898d74789ea5921c181bf" name="af731a7bb9c0898d74789ea5921c181bf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af731a7bb9c0898d74789ea5921c181bf">&#9670;&#160;</a></span>sma_crossover_signals()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -269,26 +361,15 @@ Functions</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">size_t</td>          <td class="paramname"><span class="paramname"><em>short_w</em></span>, </td>
+          <td class="paramtype">std::size_t</td>          <td class="paramname"><span class="paramname"><em>short_w</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">size_t</td>          <td class="paramname"><span class="paramname"><em>long_w</em></span>&#160;)</td>
+          <td class="paramtype">std::size_t</td>          <td class="paramname"><span class="paramname"><em>long_w</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
-
-<p>Генерирует сигналы Buy/Sell на основе пересечения двух SMA. </p>
-<dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramname">prices</td><td>Вектор цен. </td></tr>
-    <tr><td class="paramname">short_w</td><td>Размер короткого окна. </td></tr>
-    <tr><td class="paramname">long_w</td><td>Размер длинного окна. </td></tr>
-  </table>
-  </dd>
-</dl>
-<dl class="section return"><dt>Returns</dt><dd>Вектор сигналов (Buy, Sell, Hold). </dd></dl>
 
 </div>
 </div>
@@ -311,7 +392,107 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>Вычисляет общую доходность (Total Return). </p>
+</div>
+</div>
+<a id="abafcf1ead0a7664e8ca90182798228f3" name="abafcf1ead0a7664e8ca90182798228f3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abafcf1ead0a7664e8ca90182798228f3">&#9670;&#160;</a></span>write_csv_report()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void backtest::write_csv_report </td>
+          <td>(</td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>path</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::vector&lt; std::string &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>dates</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::vector&lt; <a class="el" href="structbacktest_1_1Bar.html">Bar</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>bars</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::vector&lt; double &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>short_sma</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::vector&lt; double &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>long_sma</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::vector&lt; <a class="el" href="#ac634b20e055597bf33c9e6057fb3522d">Signal</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>signals</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structbacktest_1_1Result.html">Result</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>strategy</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structbacktest_1_1BuyHoldResult.html">BuyHoldResult</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>buy_hold</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a3cc17a1ad1bc2d1ec7d2143631007767" name="a3cc17a1ad1bc2d1ec7d2143631007767"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3cc17a1ad1bc2d1ec7d2143631007767">&#9670;&#160;</a></span>write_html_report()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void backtest::write_html_report </td>
+          <td>(</td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>path</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::vector&lt; std::string &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>dates</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::vector&lt; <a class="el" href="structbacktest_1_1Bar.html">Bar</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>bars</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::vector&lt; double &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>short_sma</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::vector&lt; double &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>long_sma</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::vector&lt; <a class="el" href="#ac634b20e055597bf33c9e6057fb3522d">Signal</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>signals</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structbacktest_1_1Result.html">Result</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>strategy</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structbacktest_1_1BuyHoldResult.html">BuyHoldResult</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>buy_hold</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
 
 </div>
 </div>
